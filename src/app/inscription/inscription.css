@@ -1,0 +1,21 @@
+.act:hover{
+	background-color: blue;
+	color:white;
+
+}
+/*.act{
+	background-color: white;
+	color:blue;
+	font: bolt;
+
+}*/
+.act:active{
+	background-color: green;
+	color:red;
+
+}
+.act:link{
+	background-color: white;
+	color:green;
+
+}

@@ -1,0 +1,42 @@
+/*host:{
+    --couleurdefond: (blue);
+    --couleur-titre:(green);
+    --couleur-entete:(yellow);
+}*/
+.ent{
+    background-color: wheate;
+     width:50%;
+     height: 30%;
+	 color: yellow;
+	 font-size: 100px;
+	 animation:gora 5s infinite;
+	 
+}
+@keyframes gora{
+	0%{	background-color: wheate;
+	   width:50%;
+	   height: 30%;
+	 color: yellow;
+	 font-size: 100px;
+	
+	 border-left: solid 2px blue;
+ }
+	 
+	 50%{	background-color:wheate;
+	 	   width:50%;
+	 	   height: 30%;
+	 	 color: white;
+	 	 font-size: 100px;
+		 border-top: solid 2px red;
+	
+	 }
+	 100%{background-color: wheate;
+		 	   width:50%;
+		 	   height: 30%;
+		 	 color: black;
+		 	 font-size: 100px;
+			 border: solid 2px green;
+			 
+		 }
+	
+}
